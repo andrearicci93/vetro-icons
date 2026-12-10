@@ -9,6 +9,9 @@ names match the tile's name come first, then every pack, group by group. The das
 and hands it to Vetro on the TV like a picture you upload yourself, so the TV needs no internet access and nothing changes until you
 choose.
 
+To dress the whole row at once, **Launcher → Row → Icon library → Find icons** lists the icon of the same name for every tile and input,
+from the pack you pick; untick what you want to keep, then press **Use**.
+
 ## Packs
 
 The icons come in packs, one folder each under `packs/`. A pack is a set that looks the same throughout: one style, one hand or one
