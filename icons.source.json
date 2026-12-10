@@ -1,0 +1,36 @@
+{
+  "comment": "The list scripts/build.cjs turns into icons/*.png and index.json. Edit this file, not index.json. keywords: lowercase words or phrases matched as whole words against a tile's name (the longest match wins).",
+  "icons": [
+    {"id": "playstation", "label": "PlayStation", "group": "Consoles", "svg": "si-playstation.svg", "from": "simple-icons", "keywords": ["playstation", "ps5", "ps4", "ps3", "ps 5", "ps 4", "sony interactive"]},
+    {"id": "playstation-5", "label": "PlayStation 5", "group": "Consoles", "svg": "si-playstation5.svg", "from": "simple-icons", "keywords": ["playstation 5", "playstation5"]},
+    {"id": "playstation-4", "label": "PlayStation 4", "group": "Consoles", "svg": "si-playstation4.svg", "from": "simple-icons", "keywords": ["playstation 4", "playstation4"]},
+    {"id": "nintendo-switch", "label": "Nintendo Switch", "group": "Consoles", "svg": "bi-nintendo-switch.svg", "from": "bootstrap-icons", "keywords": ["nintendo switch", "switch", "nintendo"]},
+    {"id": "nintendo-switch-2", "label": "Nintendo Switch 2", "group": "Consoles", "svg": "bi-nintendo-switch.svg", "from": "bootstrap-icons", "suffix": "2", "keywords": ["nintendo switch 2", "switch 2", "switch2"]},
+    {"id": "xbox", "label": "Xbox", "group": "Consoles", "svg": "bi-xbox.svg", "from": "bootstrap-icons", "keywords": ["xbox", "xbox series", "xbox one"]},
+    {"id": "steam-deck", "label": "Steam Deck", "group": "Consoles", "svg": "si-steamdeck.svg", "from": "simple-icons", "keywords": ["steam deck", "steamdeck"]},
+    {"id": "steam", "label": "Steam", "group": "Consoles", "svg": "si-steam.svg", "from": "simple-icons", "keywords": ["steam", "steam link", "big picture"]},
+    {"id": "apple-tv", "label": "Apple TV", "group": "Streaming", "svg": "si-appletv.svg", "from": "simple-icons", "keywords": ["apple tv", "appletv"]},
+    {"id": "roku", "label": "Roku", "group": "Streaming", "svg": "si-roku.svg", "from": "simple-icons", "keywords": ["roku"]},
+    {"id": "google-tv", "label": "Google TV", "group": "Streaming", "svg": "si-googletv.svg", "from": "simple-icons", "keywords": ["google tv", "googletv", "android tv", "androidtv"]},
+    {"id": "chromecast", "label": "Chromecast", "group": "Streaming", "svg": "si-googlecast.svg", "from": "simple-icons", "keywords": ["chromecast", "google cast"]},
+    {"id": "nvidia-shield", "label": "NVIDIA Shield", "group": "Streaming", "svg": "si-nvidia.svg", "from": "simple-icons", "keywords": ["shield", "nvidia shield", "nvidia"]},
+    {"id": "kodi", "label": "Kodi", "group": "Streaming", "svg": "si-kodi.svg", "from": "simple-icons", "keywords": ["kodi", "libreelec", "coreelec", "osmc"]},
+    {"id": "sonos", "label": "Sonos", "group": "Audio", "svg": "si-sonos.svg", "from": "simple-icons", "keywords": ["sonos"]},
+    {"id": "soundbar", "label": "Soundbar or speaker", "group": "Audio", "svg": "bi-speaker.svg", "from": "bootstrap-icons", "keywords": ["soundbar", "speaker", "receiver", "av receiver", "amplifier", "home theater", "home theatre", "avr"]},
+    {"id": "pc", "label": "PC", "group": "Devices", "svg": "bi-pc-display.svg", "from": "bootstrap-icons", "keywords": ["pc", "computer", "desktop", "htpc", "mac", "mac mini"]},
+    {"id": "laptop", "label": "Laptop", "group": "Devices", "svg": "bi-laptop.svg", "from": "bootstrap-icons", "keywords": ["laptop", "notebook", "macbook"]},
+    {"id": "game-console", "label": "Game console", "group": "Devices", "svg": "bi-controller.svg", "from": "bootstrap-icons", "keywords": ["console", "game", "gaming", "retro", "emulator"]},
+    {"id": "blu-ray", "label": "Blu-ray or DVD player", "group": "Devices", "svg": "bi-disc.svg", "from": "bootstrap-icons", "keywords": ["blu-ray", "bluray", "blu ray", "dvd", "bd player", "disc"]},
+    {"id": "set-top-box", "label": "Set-top box", "group": "Devices", "svg": "bi-router.svg", "from": "bootstrap-icons", "keywords": ["set-top box", "set top box", "stb", "cable", "cable box", "satellite", "decoder", "sky", "tivo"]},
+    {"id": "camera", "label": "Camera", "group": "Devices", "svg": "bi-camera-video.svg", "from": "bootstrap-icons", "keywords": ["camera", "camcorder", "webcam"]},
+    {"id": "phone", "label": "Phone or tablet", "group": "Devices", "svg": "bi-phone.svg", "from": "bootstrap-icons", "keywords": ["phone", "tablet", "ipad", "iphone", "mhl"]},
+    {"id": "projector", "label": "Projector", "group": "Devices", "svg": "bi-projector.svg", "from": "bootstrap-icons", "keywords": ["projector"]},
+    {"id": "usb", "label": "USB drive", "group": "Devices", "svg": "bi-usb-drive.svg", "from": "bootstrap-icons", "keywords": ["usb", "usb drive", "flash drive"]},
+    {"id": "cast", "label": "Casting", "group": "Devices", "svg": "bi-cast.svg", "from": "bootstrap-icons", "keywords": ["cast", "airplay", "miracast", "screen mirroring"]},
+    {"id": "tv", "label": "TV", "group": "Devices", "svg": "bi-tv.svg", "from": "bootstrap-icons", "keywords": ["antenna", "aerial", "live tv"]}
+  ],
+  "sources": {
+    "simple-icons": {"name": "Simple Icons", "version": "16.40.0", "url": "https://github.com/simple-icons/simple-icons", "license": "CC0-1.0"},
+    "bootstrap-icons": {"name": "Bootstrap Icons", "version": "1.13.2", "url": "https://github.com/twbs/icons", "license": "MIT"}
+  }
+}

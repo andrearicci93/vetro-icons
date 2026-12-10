@@ -1,0 +1,428 @@
+{
+  "format": "vetro-icon-index",
+  "version": 1,
+  "icons": [
+    {
+      "id": "playstation",
+      "label": "PlayStation",
+      "group": "Consoles",
+      "file": "icons/playstation.png",
+      "sha256": "f9105a4c1d331779f871ce50e901f77d62536147d068ea9248be366d026a607b",
+      "size": 256,
+      "keywords": [
+        "playstation",
+        "ps5",
+        "ps4",
+        "ps3",
+        "ps 5",
+        "ps 4",
+        "sony interactive"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "playstation-5",
+      "label": "PlayStation 5",
+      "group": "Consoles",
+      "file": "icons/playstation-5.png",
+      "sha256": "a800226e1f3986153793888655b1dc35371d313e8098e7f82d5bcc98c5be536d",
+      "size": 256,
+      "keywords": [
+        "playstation 5",
+        "playstation5"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "playstation-4",
+      "label": "PlayStation 4",
+      "group": "Consoles",
+      "file": "icons/playstation-4.png",
+      "sha256": "a9f8304e6163dbec31d617429cd64a5239c0702a1d8329a747fe9db91d8f3fab",
+      "size": 256,
+      "keywords": [
+        "playstation 4",
+        "playstation4"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "nintendo-switch",
+      "label": "Nintendo Switch",
+      "group": "Consoles",
+      "file": "icons/nintendo-switch.png",
+      "sha256": "7104e1b3f98f551d3654334fcc6563f2401af4c87b4e8ffdf4e96aa64d9e4c13",
+      "size": 256,
+      "keywords": [
+        "nintendo switch",
+        "switch",
+        "nintendo"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "nintendo-switch-2",
+      "label": "Nintendo Switch 2",
+      "group": "Consoles",
+      "file": "icons/nintendo-switch-2.png",
+      "sha256": "658e0396cd8ee309e1fa4b79445c3c4393262415fbef41bfe074b3fb5039a3e5",
+      "size": 256,
+      "keywords": [
+        "nintendo switch 2",
+        "switch 2",
+        "switch2"
+      ],
+      "source": "Bootstrap Icons 1.13.2 (with \"2\" added)",
+      "license": "MIT"
+    },
+    {
+      "id": "xbox",
+      "label": "Xbox",
+      "group": "Consoles",
+      "file": "icons/xbox.png",
+      "sha256": "48f67bb13460e8b451e772883d12859207ec6c4dec4678c2899c0aade8452d4c",
+      "size": 256,
+      "keywords": [
+        "xbox",
+        "xbox series",
+        "xbox one"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "steam-deck",
+      "label": "Steam Deck",
+      "group": "Consoles",
+      "file": "icons/steam-deck.png",
+      "sha256": "c8df4b0b10643a83b525416c9a062ae85f8f631cf303c81241d6280f8423c88e",
+      "size": 256,
+      "keywords": [
+        "steam deck",
+        "steamdeck"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "steam",
+      "label": "Steam",
+      "group": "Consoles",
+      "file": "icons/steam.png",
+      "sha256": "683451e09035705a92c7aa53d2d5470e4e985e6b19293761c9ab336e34ef5f52",
+      "size": 256,
+      "keywords": [
+        "steam",
+        "steam link",
+        "big picture"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "apple-tv",
+      "label": "Apple TV",
+      "group": "Streaming",
+      "file": "icons/apple-tv.png",
+      "sha256": "fcad5f556a92cd6866e9550d3c44ca1f9ba5b4404f9982eb862aff1c96872f93",
+      "size": 256,
+      "keywords": [
+        "apple tv",
+        "appletv"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "roku",
+      "label": "Roku",
+      "group": "Streaming",
+      "file": "icons/roku.png",
+      "sha256": "461d94a0167c3858f8b8bdb7b486babad08b7f8d3987033250f15a22a0621216",
+      "size": 256,
+      "keywords": [
+        "roku"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "google-tv",
+      "label": "Google TV",
+      "group": "Streaming",
+      "file": "icons/google-tv.png",
+      "sha256": "137d5346d9a6ace814a054c9e80b7c9533ca1d39a2c9c5684d928d2e007edb95",
+      "size": 256,
+      "keywords": [
+        "google tv",
+        "googletv",
+        "android tv",
+        "androidtv"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "chromecast",
+      "label": "Chromecast",
+      "group": "Streaming",
+      "file": "icons/chromecast.png",
+      "sha256": "afb77a1df2fb74f475edf4bd3480fee0b35fd07c4ec270953dbb92db64dc0de6",
+      "size": 256,
+      "keywords": [
+        "chromecast",
+        "google cast"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "nvidia-shield",
+      "label": "NVIDIA Shield",
+      "group": "Streaming",
+      "file": "icons/nvidia-shield.png",
+      "sha256": "048cf6d648da2d80279d67d429b4c4ea12d19bb99156e22f826f29c708afbcb0",
+      "size": 256,
+      "keywords": [
+        "shield",
+        "nvidia shield",
+        "nvidia"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "kodi",
+      "label": "Kodi",
+      "group": "Streaming",
+      "file": "icons/kodi.png",
+      "sha256": "352793fc23b39855dfdc36e3956f3983453da2940dde4938f5489320d412cb62",
+      "size": 256,
+      "keywords": [
+        "kodi",
+        "libreelec",
+        "coreelec",
+        "osmc"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "sonos",
+      "label": "Sonos",
+      "group": "Audio",
+      "file": "icons/sonos.png",
+      "sha256": "ac8b7740b546b60e535514d3da450c980694c1de73f4f41ea853b414d66fe99c",
+      "size": 256,
+      "keywords": [
+        "sonos"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "soundbar",
+      "label": "Soundbar or speaker",
+      "group": "Audio",
+      "file": "icons/soundbar.png",
+      "sha256": "d43b7e7d092d6571cee76eb60a3050167f60ea089697ab6bf1fcee85f2639619",
+      "size": 256,
+      "keywords": [
+        "soundbar",
+        "speaker",
+        "receiver",
+        "av receiver",
+        "amplifier",
+        "home theater",
+        "home theatre",
+        "avr"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "pc",
+      "label": "PC",
+      "group": "Devices",
+      "file": "icons/pc.png",
+      "sha256": "b14b8381cb2448ca5d2ed362254d6a91ba859a15a2f9a6cecb8b3fc521fc990f",
+      "size": 256,
+      "keywords": [
+        "pc",
+        "computer",
+        "desktop",
+        "htpc",
+        "mac",
+        "mac mini"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "laptop",
+      "label": "Laptop",
+      "group": "Devices",
+      "file": "icons/laptop.png",
+      "sha256": "c7eab413dcdf12e988305479ad4c364b9f3eb84422da64848e5e33846c60ae07",
+      "size": 256,
+      "keywords": [
+        "laptop",
+        "notebook",
+        "macbook"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "game-console",
+      "label": "Game console",
+      "group": "Devices",
+      "file": "icons/game-console.png",
+      "sha256": "78de88886425f353c1afc318f6c26c3dc5b1a144a3c76d9b807da0505a5a4d35",
+      "size": 256,
+      "keywords": [
+        "console",
+        "game",
+        "gaming",
+        "retro",
+        "emulator"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "blu-ray",
+      "label": "Blu-ray or DVD player",
+      "group": "Devices",
+      "file": "icons/blu-ray.png",
+      "sha256": "2d86ceab6b2423c8124f722d17f5310dc9a78252879e71eb7582224eb08f45db",
+      "size": 256,
+      "keywords": [
+        "blu-ray",
+        "bluray",
+        "blu ray",
+        "dvd",
+        "bd player",
+        "disc"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "set-top-box",
+      "label": "Set-top box",
+      "group": "Devices",
+      "file": "icons/set-top-box.png",
+      "sha256": "60902ff2d5188b1167f17b6028b2329e608430a8647064ed815d607a99f42b60",
+      "size": 256,
+      "keywords": [
+        "set-top box",
+        "set top box",
+        "stb",
+        "cable",
+        "cable box",
+        "satellite",
+        "decoder",
+        "sky",
+        "tivo"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "camera",
+      "label": "Camera",
+      "group": "Devices",
+      "file": "icons/camera.png",
+      "sha256": "31a3576737420b415966f046afb9e5520c4b56f78c0c4014105ef743bd244ec8",
+      "size": 256,
+      "keywords": [
+        "camera",
+        "camcorder",
+        "webcam"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "phone",
+      "label": "Phone or tablet",
+      "group": "Devices",
+      "file": "icons/phone.png",
+      "sha256": "98a3aa47e2dd2ee4266c9a893b8b6604170369cc7fd47da9df2d4fb6cac7e902",
+      "size": 256,
+      "keywords": [
+        "phone",
+        "tablet",
+        "ipad",
+        "iphone",
+        "mhl"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "projector",
+      "label": "Projector",
+      "group": "Devices",
+      "file": "icons/projector.png",
+      "sha256": "bc2e9317b25768761f41ec017230420e1248584d799e1d545217db3fc58f666a",
+      "size": 256,
+      "keywords": [
+        "projector"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "usb",
+      "label": "USB drive",
+      "group": "Devices",
+      "file": "icons/usb.png",
+      "sha256": "0318a1a3ca0248f102f6f50071849b3c2d38bdda5c2568b5acad1e7474f60ac1",
+      "size": 256,
+      "keywords": [
+        "usb",
+        "usb drive",
+        "flash drive"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "cast",
+      "label": "Casting",
+      "group": "Devices",
+      "file": "icons/cast.png",
+      "sha256": "c41aaed4d4a86c39b61505d49c065edaed6d969fde7fc54a159ebab69be10a5e",
+      "size": 256,
+      "keywords": [
+        "cast",
+        "airplay",
+        "miracast",
+        "screen mirroring"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "id": "tv",
+      "label": "TV",
+      "group": "Devices",
+      "file": "icons/tv.png",
+      "sha256": "f3013199d00d2e1b0c63e62ff195d36572e4e028146a4450327a78d8cb539444",
+      "size": 256,
+      "keywords": [
+        "antenna",
+        "aerial",
+        "live tv"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    }
+  ]
+}
