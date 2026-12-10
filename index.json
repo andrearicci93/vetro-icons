@@ -8,7 +8,7 @@
       "description": "Logos and device pictures for what people plug into a TV: consoles, streaming boxes, sound systems, PCs. White marks on a transparent background, from Simple Icons and Bootstrap Icons.",
       "author": "Vetro contributors",
       "homepage": "https://github.com/andrearicci93/vetro-icons/tree/main/packs/vetro",
-      "icons": 27
+      "icons": 28
     }
   ],
   "icons": [
@@ -266,6 +266,26 @@
         "home theater",
         "home theatre",
         "avr"
+      ],
+      "source": "Bootstrap Icons 1.13.2",
+      "license": "MIT"
+    },
+    {
+      "pack": "vetro",
+      "id": "karaoke",
+      "label": "Karaoke machine",
+      "group": "Audio",
+      "file": "packs/vetro/icons/karaoke.png",
+      "sha256": "83263393b19acd63046ba3f720816460961e8d477f1d5dd3312f7141d5926926",
+      "size": 256,
+      "keywords": [
+        "karaoke",
+        "karaoke machine",
+        "microphone",
+        "mic",
+        "singing",
+        "sing",
+        "singstar"
       ],
       "source": "Bootstrap Icons 1.13.2",
       "license": "MIT"

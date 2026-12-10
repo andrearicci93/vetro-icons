@@ -4,7 +4,7 @@ Pictures for the tiles of [Vetro](https://github.com/andrearicci93/vetro)'s laun
 Samsung TV. Samsung draws most devices on an HDMI input with the same generic picture (a PlayStation 5 gets the "Game" one); here
 are pictures for the devices people plug in: consoles, streaming boxes, sound systems, PCs.
 
-In the Vetro dashboard, **Launcher → Tiles → Names and pictures**, a tile of the row gets **Choose from the library**: the icons whose
+In the Vetro dashboard, **Launcher → Row**, pick a tile, and under **Picture** press **Choose from the icon library**: the icons whose
 names match the tile's name come first, then every pack, group by group. The dashboard downloads the chosen PNG from this repository
 and hands it to Vetro on the TV like a picture you upload yourself, so the TV needs no internet access and nothing changes until you
 choose.
