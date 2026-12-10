@@ -17,7 +17,7 @@
     {"id": "kodi", "label": "Kodi", "group": "Streaming", "svg": "si-kodi.svg", "from": "simple-icons", "keywords": ["kodi", "libreelec", "coreelec", "osmc"]},
     {"id": "sonos", "label": "Sonos", "group": "Audio", "svg": "si-sonos.svg", "from": "simple-icons", "keywords": ["sonos"]},
     {"id": "soundbar", "label": "Soundbar or speaker", "group": "Audio", "svg": "bi-speaker.svg", "from": "bootstrap-icons", "keywords": ["soundbar", "speaker", "receiver", "av receiver", "amplifier", "home theater", "home theatre", "avr"]},
-    {"id": "karaoke", "label": "Karaoke machine", "group": "Audio", "svg": "bi-mic.svg", "from": "bootstrap-icons", "keywords": ["karaoke", "karaoke machine", "microphone", "mic", "singing", "sing", "singstar"]},
+    {"id": "karaoke", "label": "Karaoke machine", "group": "Audio", "svg": "vetro-karaoke.svg", "from": "vetro", "keywords": ["karaoke", "karaoke machine", "microphone", "mic", "singing", "sing", "singstar"]},
     {"id": "pc", "label": "PC", "group": "Devices", "svg": "bi-pc-display.svg", "from": "bootstrap-icons", "keywords": ["pc", "computer", "desktop", "htpc", "mac", "mac mini"]},
     {"id": "laptop", "label": "Laptop", "group": "Devices", "svg": "bi-laptop.svg", "from": "bootstrap-icons", "keywords": ["laptop", "notebook", "macbook"]},
     {"id": "game-console", "label": "Game console", "group": "Devices", "svg": "bi-controller.svg", "from": "bootstrap-icons", "keywords": ["console", "game", "gaming", "retro", "emulator"]},
@@ -32,6 +32,7 @@
   ],
   "sources": {
     "simple-icons": {"name": "Simple Icons", "version": "16.40.0", "url": "https://github.com/simple-icons/simple-icons", "license": "CC0-1.0"},
-    "bootstrap-icons": {"name": "Bootstrap Icons", "version": "1.13.2", "url": "https://github.com/twbs/icons", "license": "MIT"}
+    "bootstrap-icons": {"name": "Bootstrap Icons", "version": "1.13.2", "url": "https://github.com/twbs/icons", "license": "MIT"},
+    "vetro": {"name": "Vetro icons", "url": "https://github.com/andrearicci93/vetro-icons", "license": "MIT"}
   }
 }

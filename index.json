@@ -5,7 +5,7 @@
     {
       "id": "vetro",
       "name": "Vetro",
-      "description": "Logos and device pictures for what people plug into a TV: consoles, streaming boxes, sound systems, PCs. White marks on a transparent background, from Simple Icons and Bootstrap Icons.",
+      "description": "Logos and device pictures for what people plug into a TV: consoles, streaming boxes, sound systems, PCs. White marks on a transparent background, from Simple Icons and Bootstrap Icons, and a few drawn for the pack.",
       "author": "Vetro contributors",
       "homepage": "https://github.com/andrearicci93/vetro-icons/tree/main/packs/vetro",
       "icons": 28
@@ -276,7 +276,7 @@
       "label": "Karaoke machine",
       "group": "Audio",
       "file": "packs/vetro/icons/karaoke.png",
-      "sha256": "83263393b19acd63046ba3f720816460961e8d477f1d5dd3312f7141d5926926",
+      "sha256": "5c4f5bc8cc9bf546526c78e76cc8da8f7ebba1a99c3af1beb3f879be34dc7c85",
       "size": 256,
       "keywords": [
         "karaoke",
@@ -287,7 +287,7 @@
         "sing",
         "singstar"
       ],
-      "source": "Bootstrap Icons 1.13.2",
+      "source": "Vetro icons",
       "license": "MIT"
     },
     {

@@ -16,7 +16,7 @@ source. Several packs can have an icon for the same device; you pick the one tha
 
 | Pack | Folder | Icons |
 | --- | --- | --- |
-| Vetro | `packs/vetro/` | Logos and device pictures, white on transparent, from Simple Icons and Bootstrap Icons |
+| Vetro | `packs/vetro/` | Logos and device pictures, white on transparent, from Simple Icons and Bootstrap Icons, plus a few drawn for the pack |
 
 ## Format
 
