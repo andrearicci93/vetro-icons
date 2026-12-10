@@ -38,7 +38,7 @@ for (const dir of fs.readdirSync(path.join(ROOT, 'packs')).sort((a, b) => (b ===
     const s = src.sources[e.from];
     if (!s) throw Error(rel + ': "from" must name one of the pack\'s sources');
     icons.push({ pack: dir, id: e.id, label: e.label, group: e.group, file: rel, sha256: crypto.createHash('sha256').update(png).digest('hex'), size: SIDE,
-      keywords: e.keywords, source: s.name + (s.version ? ' ' + s.version : '') + (e.suffix ? ' (with "' + e.suffix + '" added)' : ''), license: s.license });
+      keywords: e.keywords, ...(e.apps ? { apps: e.apps } : {}), source: s.name + (s.version ? ' ' + s.version : '') + (e.suffix ? ' (with "' + e.suffix + '" added)' : ''), license: s.license });
   }
   packs.push({ id: dir, name: meta.name, description: meta.description, author: meta.author, homepage: meta.homepage, icons: src.icons.length });
 }

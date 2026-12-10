@@ -29,7 +29,8 @@ source. Several packs can have an icon for the same device; you pick the one tha
   mark on a transparent background looks best.
 - `index.json`: the list Vetro reads (`format: "vetro-icon-index"`, `version: 2`). `packs` lists the packs; `icons` has, for each
   icon: `pack`, `id`, `label`, `group`, `file`, `sha256` of the file, `size`, `keywords` (lowercase words or phrases matched as whole
-  words against a tile's name; the longest match ranks first), `source` and `license`.
+  words against a tile's name; the longest match ranks first), `apps` when the icon is for an app (its Tizen app ids, such as
+  `org.tizen.netflix-app`: an app tile with one of them gets the icon first, whatever its name), `source` and `license`.
 
 `index.json` and the `icons/` folders are generated: do not edit them by hand. The list is not signed. A file only ever becomes a
 picture on a tile, and Vetro accepts it only as a PNG of 32 to 1024 pixels and up to 512 KB, as it does with an upload.
@@ -38,7 +39,7 @@ picture on a tile, and Vetro accepts it only as a PNG of 32 to 1024 pixels and u
 
 1. Put the drawing in the pack's `src/`, under a license that allows it (CC0, MIT or similar), and say where it comes from in the
    pack's `NOTICES.md`. No pictures taken from a TV's firmware or from Samsung.
-2. Add an entry to the pack's `icons.source.json`: `id`, `label`, `group`, `from` (one of the pack's `sources`), `keywords`, and
+2. Add an entry to the pack's `icons.source.json`: `id`, `label`, `group`, `from` (one of the pack's `sources`), `keywords`, `apps` for an app's icon (optional), and
    either `svg` (drawn white and fitted into the square) or `png` (used as it is, already 256 x 256).
 3. `node scripts/build.cjs` (needs `rsvg-convert`, from librsvg, for SVG entries), then `node scripts/check.cjs`.
 4. Open a pull request with the drawing, the entry and the generated files. CI runs the check.

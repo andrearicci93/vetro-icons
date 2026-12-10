@@ -37,6 +37,7 @@ for (const e of d.icons) {
   const file = 'packs/' + e.pack + '/icons/' + e.id + '.png';
   if (e.file !== file) fail(where + ': file must be ' + file);
   if (!Array.isArray(e.keywords) || e.keywords.some(k => typeof k !== 'string' || k !== k.toLowerCase().trim() || !k || k.length > 40)) fail(where + ': keywords must be lowercase words');
+  if (e.apps !== undefined && (!Array.isArray(e.apps) || !e.apps.length || e.apps.length > 20 || e.apps.some(a => typeof a !== 'string' || !/^[A-Za-z0-9._-]{1,100}$/.test(a)))) fail(where + ': apps must be a list of Tizen app ids');
   if (typeof e.source !== 'string' || !text(e.license, 80)) fail(where + ': source and license are required');
   let png; try { png = fs.readFileSync(path.join(ROOT, file)); } catch (x) { fail(where + ': ' + file + ' is missing'); continue; }
   stray.get(e.pack).delete(e.id + '.png');
