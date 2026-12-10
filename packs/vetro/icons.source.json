@@ -1,5 +1,5 @@
 {
-  "comment": "The list scripts/build.cjs turns into icons/*.png and index.json. Edit this file, not index.json. keywords: lowercase words or phrases matched as whole words against a tile's name (the longest match wins).",
+  "comment": "The Vetro pack: scripts/build.cjs turns this list into icons/*.png here and into this pack's entries in the root index.json. Edit this file, not index.json. An entry takes an svg from src/ (drawn white, fitted into 256 x 256) or a png from src/ (used as it is, 256 x 256). keywords: lowercase words or phrases matched as whole words against a tile's name (the longest match wins).",
   "icons": [
     {"id": "playstation", "label": "PlayStation", "group": "Consoles", "svg": "si-playstation.svg", "from": "simple-icons", "keywords": ["playstation", "ps5", "ps4", "ps3", "ps 5", "ps 4", "sony interactive"]},
     {"id": "playstation-5", "label": "PlayStation 5", "group": "Consoles", "svg": "si-playstation5.svg", "from": "simple-icons", "keywords": ["playstation 5", "playstation5"]},
