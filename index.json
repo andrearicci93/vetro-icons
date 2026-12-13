@@ -5,10 +5,10 @@
     {
       "id": "vetro",
       "name": "Vetro",
-      "description": "Logos and device pictures for what people plug into a TV: consoles, streaming boxes, sound systems, PCs. White marks on a transparent background, from Simple Icons and Bootstrap Icons, and a few drawn for the pack.",
+      "description": "Logos and pictures for what people plug into a TV and the apps they watch: consoles, streaming boxes, sound systems, PCs, video and music apps. White marks on a transparent background, from Simple Icons, Bootstrap Icons, Tabler Icons and Phosphor, and a few drawn for the pack.",
       "author": "Vetro contributors",
       "homepage": "https://github.com/andrearicci93/vetro-icons/tree/main/packs/vetro",
-      "icons": 28
+      "icons": 55
     }
   ],
   "icons": [
@@ -138,6 +138,9 @@
         "steam link",
         "big picture"
       ],
+      "apps": [
+        "TSLinkTV01.TizenSteamLink"
+      ],
       "source": "Simple Icons 16.40.0",
       "license": "CC0-1.0"
     },
@@ -152,6 +155,9 @@
       "keywords": [
         "apple tv",
         "appletv"
+      ],
+      "apps": [
+        "com.samsung.tv.aria-video"
       ],
       "source": "Simple Icons 16.40.0",
       "license": "CC0-1.0"
@@ -378,7 +384,6 @@
         "cable box",
         "satellite",
         "decoder",
-        "sky",
         "tivo"
       ],
       "source": "Bootstrap Icons 1.13.2",
@@ -471,15 +476,471 @@
       "label": "TV",
       "group": "Devices",
       "file": "packs/vetro/icons/tv.png",
-      "sha256": "f3013199d00d2e1b0c63e62ff195d36572e4e028146a4450327a78d8cb539444",
+      "sha256": "fec732992e021a7616e030b19e81ffdddb323471209e880768af3d9640f59233",
       "size": 256,
       "keywords": [
+        "tv",
+        "television",
         "antenna",
         "aerial",
         "live tv"
       ],
-      "source": "Bootstrap Icons 1.13.2",
+      "source": "Phosphor Icons 2.1.1",
       "license": "MIT"
+    },
+    {
+      "pack": "vetro",
+      "id": "netflix",
+      "label": "Netflix",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/netflix.png",
+      "sha256": "965b4fa9e7b3f47eb364e2655dc1130e0c0d004e4c2ba6c530b0b5c29f9d122e",
+      "size": 256,
+      "keywords": [
+        "netflix"
+      ],
+      "apps": [
+        "org.tizen.netflix-app",
+        "RN1MCdNq8t.Netflix"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "youtube",
+      "label": "YouTube",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/youtube.png",
+      "sha256": "fdeb3ce6619da1d7d47c05fc9408b5cce84b9360ea53921f5c5e0d875cb0cdbb",
+      "size": 256,
+      "keywords": [
+        "youtube"
+      ],
+      "apps": [
+        "9Ur5IzDKqV.TizenYouTube",
+        "com.samsung.tv.cobalt-yt"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "prime-video",
+      "label": "Prime Video",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/prime-video.png",
+      "sha256": "314d7f58770a1cd7199288fe527a0b2fd34b243aff46e607f2caf298fa200954",
+      "size": 256,
+      "keywords": [
+        "prime video",
+        "amazon prime",
+        "prime"
+      ],
+      "apps": [
+        "org.tizen.primevideo"
+      ],
+      "source": "Tabler Icons 3.58.0",
+      "license": "MIT"
+    },
+    {
+      "pack": "vetro",
+      "id": "disney-plus",
+      "label": "Disney+",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/disney-plus.png",
+      "sha256": "4694bf61714a8642be774a256b7e8190f41b659ec34a9f4c02555e53d696b586",
+      "size": 256,
+      "keywords": [
+        "disney plus",
+        "disney"
+      ],
+      "apps": [
+        "MCmYXNxgcu.DisneyPlus"
+      ],
+      "source": "Tabler Icons 3.58.0 (with \"+\" added)",
+      "license": "MIT"
+    },
+    {
+      "pack": "vetro",
+      "id": "hbo-max",
+      "label": "HBO Max",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/hbo-max.png",
+      "sha256": "419cd473c2a21c4825a9cbacd3fff5bdfa4b5cb10b15fe7bc53da2b570328b7d",
+      "size": 256,
+      "keywords": [
+        "hbo max",
+        "hbo",
+        "max"
+      ],
+      "apps": [
+        "cj37Ni3qXM.HBONow"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "paramount-plus",
+      "label": "Paramount+",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/paramount-plus.png",
+      "sha256": "1cbb75c0c32c83b119e0ed166639590df70dea1f451b796325a8bcca48618e34",
+      "size": 256,
+      "keywords": [
+        "paramount plus",
+        "paramount"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "crunchyroll",
+      "label": "Crunchyroll",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/crunchyroll.png",
+      "sha256": "d581b4b2072c4b621779e76df4b1d72da50106920002524d15bee4954f623294",
+      "size": 256,
+      "keywords": [
+        "crunchyroll"
+      ],
+      "apps": [
+        "OGLLvqej7u.CrunchyrollWebApp",
+        "qXuEoRvlCp.Crunchyroll"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "dazn",
+      "label": "DAZN",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/dazn.png",
+      "sha256": "af6b4b6ce46034bc7f5dafbdcc5ada23182971b6bcc70c62454d210bc5f815b9",
+      "size": 256,
+      "keywords": [
+        "dazn"
+      ],
+      "apps": [
+        "yu1NM3vHsU.DAZN",
+        "8HwqClkwtp.DAZN"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "sky",
+      "label": "Sky",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/sky.png",
+      "sha256": "9dee0defa7eab99bcf08cc4017d6fadbbf56d3ca38a3fc8e6cdcdff1df7540a4",
+      "size": 256,
+      "keywords": [
+        "sky",
+        "sky go",
+        "sky q"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "now",
+      "label": "NOW",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/now.png",
+      "sha256": "6dbd4d8ecfaf259132cfff935ff52dfe02b3b8ab3c7eeec43d5969503b3fca15",
+      "size": 256,
+      "keywords": [
+        "now tv"
+      ],
+      "apps": [
+        "jcz0WrZYdy.NOWTV",
+        "1Qb6IoAcGC.NowTV"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "viaplay",
+      "label": "Viaplay",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/viaplay.png",
+      "sha256": "f47ba76df1185e5e6656153a8104b5c7a8a8e8a5e82f780ff6d10cc3a924be39",
+      "size": 256,
+      "keywords": [
+        "viaplay"
+      ],
+      "apps": [
+        "niYSnzL6h1.Viaplay"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "rakuten-tv",
+      "label": "Rakuten TV",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/rakuten-tv.png",
+      "sha256": "b65f6fcf9bf593adc5fc4f55c23a752cb9136cc310e4438d3ef8288a5e9e3a5c",
+      "size": 256,
+      "keywords": [
+        "rakuten tv",
+        "rakuten"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "tubi",
+      "label": "Tubi",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/tubi.png",
+      "sha256": "f5bcf3105d7b853463c196f9f13264aa70570fc8481ada58d1e20a1842d0464d",
+      "size": 256,
+      "keywords": [
+        "tubi",
+        "tubi tv"
+      ],
+      "apps": [
+        "3KA0pm7a7V.TubiTV"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "mubi",
+      "label": "MUBI",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/mubi.png",
+      "sha256": "9b7abe1c0832c25b7e7046fe661618e0dc493a772c07a06dce14aa24704c48c0",
+      "size": 256,
+      "keywords": [
+        "mubi"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "twitch",
+      "label": "Twitch",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/twitch.png",
+      "sha256": "103aa88a4ad61d9a719fcbcdcca53a520bca02a4c0ab1aadd9053efa3ca31fa5",
+      "size": 256,
+      "keywords": [
+        "twitch"
+      ],
+      "apps": [
+        "Jz7aUrV2Q4.Twitch"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "kick",
+      "label": "Kick",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/kick.png",
+      "sha256": "4cd61d438ba6c064d3b3f08e1cec460c4467781097a08122eab7defc12e0f45a",
+      "size": 256,
+      "keywords": [
+        "kick"
+      ],
+      "apps": [
+        "CrKckTV001.KickTV"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "tiktok",
+      "label": "TikTok",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/tiktok.png",
+      "sha256": "aebcc04d979ccfb601ebc5e32bf5cd042eb81a45b4a41feb1d2d38b66e441376",
+      "size": 256,
+      "keywords": [
+        "tiktok",
+        "tik tok"
+      ],
+      "apps": [
+        "9FhM0cODbY.TikTokTV"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "plex",
+      "label": "Plex",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/plex.png",
+      "sha256": "2d88296baadc83e78b1fac2bdde968595f7799aeb3eab92cda734304d4c28a6c",
+      "size": 256,
+      "keywords": [
+        "plex"
+      ],
+      "apps": [
+        "kIciSQlYEM.plex"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "jellyfin",
+      "label": "Jellyfin",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/jellyfin.png",
+      "sha256": "bed0b9f8c7ee0dd0be804b48fbcbbe3826547f830585433180974b38a9de1ac1",
+      "size": 256,
+      "keywords": [
+        "jellyfin"
+      ],
+      "apps": [
+        "AprZAARz4r.Jellyfin"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "emby",
+      "label": "Emby",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/emby.png",
+      "sha256": "88d5912f8dbd954ac017193ec4174d5ea70c4f749d9db4382d0b4618b123f94a",
+      "size": 256,
+      "keywords": [
+        "emby"
+      ],
+      "apps": [
+        "vYmY3ACVaa.emby"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "stremio",
+      "label": "Stremio",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/stremio.png",
+      "sha256": "d5569d808e014146d565bf8c0365fa77de553e2ec58427f474c90dbc2a5d84c7",
+      "size": 256,
+      "keywords": [
+        "stremio"
+      ],
+      "apps": [
+        "IkWsFHtOY9.Stremio"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "vlc",
+      "label": "VLC",
+      "group": "Video apps",
+      "file": "packs/vetro/icons/vlc.png",
+      "sha256": "b5c6a69fe9e745e0fd5f998940c7792be5783587c36c31b924f33d428a3aee7e",
+      "size": 256,
+      "keywords": [
+        "vlc"
+      ],
+      "source": "Tabler Icons 3.58.0",
+      "license": "MIT"
+    },
+    {
+      "pack": "vetro",
+      "id": "spotify",
+      "label": "Spotify",
+      "group": "Music apps",
+      "file": "packs/vetro/icons/spotify.png",
+      "sha256": "2f8be3c5bc9c85c2b34a8330279d066ed7e87b94d01fd68646a7f2b1a9ced5d0",
+      "size": 256,
+      "keywords": [
+        "spotify"
+      ],
+      "apps": [
+        "rJeHak5zRg.Spotify"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "youtube-music",
+      "label": "YouTube Music",
+      "group": "Music apps",
+      "file": "packs/vetro/icons/youtube-music.png",
+      "sha256": "077ed31b231198fdc8180bbbd9323eb9bb0ad05470fe1296e3e6d17d91f9ca24",
+      "size": 256,
+      "keywords": [
+        "youtube music"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "apple-music",
+      "label": "Apple Music",
+      "group": "Music apps",
+      "file": "packs/vetro/icons/apple-music.png",
+      "sha256": "c21a47652b3a4518bfcf342be9c2e460171e4aef6cdf78808805b51d09d482c6",
+      "size": 256,
+      "keywords": [
+        "apple music"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "deezer",
+      "label": "Deezer",
+      "group": "Music apps",
+      "file": "packs/vetro/icons/deezer.png",
+      "sha256": "31c779c607444c788eee3f3e5ec3308ec3a645e10e5477fa1e1a7be7ffef44a4",
+      "size": 256,
+      "keywords": [
+        "deezer"
+      ],
+      "apps": [
+        "cexr1qp97S.Deezer"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "vetro",
+      "id": "tidal",
+      "label": "TIDAL",
+      "group": "Music apps",
+      "file": "packs/vetro/icons/tidal.png",
+      "sha256": "3ed1469295251955f87503033257485eea8120fe7c48aa551a05e877563eb4c6",
+      "size": 256,
+      "keywords": [
+        "tidal"
+      ],
+      "apps": [
+        "tKlXh4JgOt.TIDAL"
+      ],
+      "source": "Simple Icons 16.40.0",
+      "license": "CC0-1.0"
     }
   ]
 }
