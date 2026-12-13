@@ -2,7 +2,7 @@
 
 Pictures for the tiles of [Vetro](https://github.com/andrearicci93/vetro)'s launcher, the one that replaces Samsung Home on a
 Samsung TV. Samsung draws most devices on an HDMI input with the same generic picture (a PlayStation 5 gets the "Game" one); here
-are pictures for the devices people plug in: consoles, streaming boxes, sound systems, PCs.
+are pictures for the devices people plug in (consoles, streaming boxes, sound systems, PCs) and for the best-known video and music apps.
 
 In the Vetro dashboard, **Launcher → Row**, pick a tile, and under **Picture** press **Choose from the icon library**: the icons whose
 names match the tile's name come first, then every pack, group by group. The dashboard downloads the chosen PNG from this repository
@@ -19,7 +19,7 @@ source. Several packs can have an icon for the same device; you pick the one tha
 
 | Pack | Folder | Icons |
 | --- | --- | --- |
-| Vetro | `packs/vetro/` | Logos and device pictures, white on transparent, from Simple Icons and Bootstrap Icons, plus a few drawn for the pack |
+| Vetro | `packs/vetro/` | Logos of devices and apps and device pictures, white on transparent, from Simple Icons, Bootstrap Icons, Tabler Icons and Phosphor (the TV picture is the one Vetro's launcher draws), plus a few drawn for the pack |
 
 ## Format
 
